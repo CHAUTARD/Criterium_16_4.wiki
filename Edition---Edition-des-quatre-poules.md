@@ -1,3 +1,5 @@
+[https://github.com/CHAUTARD/Criterium_16_4/blob/master/wiki/Ecran_1/Edition4poules.png?raw=true](Edition des 4 poules)
+
 Il est temps maintenant :
 
 * * d’affecter une table à chaque poule.
