@@ -1,6 +1,8 @@
 ![Ecran sélection compétition](https://github.com/CHAUTARD/Criterium_16_4/blob/master/wiki/Ecran_Competition/Ecran_competition.PNG?raw=true)
 
 La liste des compétitions déjà enregistré apparait dans le premier tableau.
+***
+
 La ligne en bleu clair représente  la dernière compétition utilisée.
 
 ![Formulaire](https://github.com/CHAUTARD/Criterium_16_4/blob/master/wiki/Ecran_Competition/formulaire.PNG?raw=true)
